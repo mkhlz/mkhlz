@@ -1,7 +1,9 @@
 <!-- ====================== HEADER ====================== -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=F7AB00&center=true&vCenter=true&width=680&height=70&lines=Hi+I'm+Mikhil+Mistry;Software+%26+Data+Engineer+%7C+8%2B+years;I+ship+clean%2C+reliable+software;Educator+%7C+Problem+solver+%7C+Builder" alt="Typing SVG" />
+<h1>Mikhil Mistry</h1>
+
+Software and data engineer. Mumbai, India.
 
 <p>
   <a href="https://mkhlz.net"><img src="https://img.shields.io/badge/Portfolio-mkhlz.net-F7AB00?style=flat&logo=firefox&logoColor=white" alt="Portfolio" /></a>
