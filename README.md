@@ -21,7 +21,7 @@ Software and data engineer. Mumbai, India.
 
 ## About Me
 
-A software and data engineer based in Mumbai, India, with 8+ years of experience shipping software and untangling data. I'm a Senior Instructor and Technology Consultant at CM Techno Solution, teaching programming, web development, and databases to students and working professionals.
+A software and data engineer based in Mumbai, India, with 8+ years of experience shipping software and untangling data. I build web apps and LLM tools, and teach at CM Techno Solution, where I also picked up Google Ads, Google Business Profile, Google Analytics, and Canva.
 
 - Currently building LLM tools on the Anthropic, OpenAI, Gemini, and Groq APIs
 - Previously worked on CORE, the child care CRM used by 600+ US and UK centers, and the TimeClock check-in system at The Learning Experience
@@ -41,6 +41,10 @@ A software and data engineer based in Mumbai, India, with 8+ years of experience
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat)
+![C](https://img.shields.io/badge/C-555555?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 **AI and LLMs**
@@ -71,6 +75,8 @@ A software and data engineer based in Mumbai, India, with 8+ years of experience
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat)
+![VBA](https://img.shields.io/badge/VBA-867DB1?style=flat)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
@@ -85,6 +91,26 @@ A software and data engineer based in Mumbai, India, with 8+ years of experience
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+
+**Marketing and Design**
+
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat&logo=googleads&logoColor=white)
+![Google Business Profile](https://img.shields.io/badge/Google_Business_Profile-4285F4?style=flat)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat&logo=googleanalytics&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat)
+![Image Editing](https://img.shields.io/badge/Image_Editing-555555?style=flat)
+
+---
+
+## Teaching
+
+Senior Instructor and Technology Consultant at CM Techno Solution, Mumbai, since July 2025. I teach students and working professionals:
+
+- **Programming:** C, C++, Java, Python, data structures and algorithms
+- **Web development:** HTML, CSS, JavaScript, React, Node.js, Spring Boot
+- **Data:** SQL and databases, Pandas, Power BI, Excel
+
+At The Learning Experience, I also mentored junior developers.
 
 ---
 
