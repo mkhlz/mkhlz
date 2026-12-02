@@ -160,9 +160,9 @@ I'm open to collaboration, mentoring, and interesting problems. Reach out:
 
 <div align="center">
 
-<a href="https://mkhlz.net"><img src="https://img.shields.io/badge/Website-mkhlz.net-F7AB00?style=flat&logo=googlechrome&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/mkhlz"><img src="https://img.shields.io/badge/LinkedIn-mkhlz-0A66C2?style=flat" /></a>
-<a href="https://leetcode.com/u/mkhlz/"><img src="https://img.shields.io/badge/LeetCode-mkhlz-FFA116?style=flat&logo=leetcode&logoColor=black" /></a>
-<a href="mailto:mikhil.mistry@gmail.com"><img src="https://img.shields.io/badge/Gmail-mikhil.mistry-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="https://mkhlz.net"><img src="https://img.shields.io/badge/Website-mkhlz.net-F7AB00?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/mkhlz"><img src="https://img.shields.io/badge/LinkedIn-mkhlz-0A66C2?style=flat" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/mkhlz/"><img src="https://img.shields.io/badge/LeetCode-mkhlz-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:mikhil.mistry@gmail.com"><img src="https://img.shields.io/badge/Gmail-mikhil.mistry-D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
 </div>
