@@ -31,6 +31,13 @@ A software and data engineer based in Mumbai, India, with 8+ years of experience
 
 ---
 
+## Open Source Contributions
+
+- [CPython #151149](https://github.com/python/cpython/issues/151149#issuecomment-7453783310): Reproduced a two-thread interaction between warnings and logging capture on Windows with context-aware warnings enabled.
+- [CPython #163179](https://github.com/python/cpython/issues/163179#issuecomment-7435743261): Reproduced IDLE's two-step undo when replacing selected text and verified that grouping the edits restores one-step undo.
+
+---
+
 ## Tech Stack
 
 **Languages**
