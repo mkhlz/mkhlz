@@ -33,6 +33,11 @@ A software and data engineer based in Mumbai, India, with 8+ years of experience
 
 ## Open Source Contributions
 
+- [Matplotlib PR #32587](https://github.com/matplotlib/matplotlib/pull/32587#pullrequestreview-6209445938): Validated `Slider.set_val` / `RangeSlider.set_val` observer ordering on Windows across `Agg`, `TkAgg` (including `flush_events()`), and `QtAgg`.
+- [pandas #72466](https://github.com/pandas-dev/pandas/issues/72466#issuecomment-7434547224): Isolated parallel `read_csv` slowdown on Windows to NumPy `array_from_text` buffer over-allocation/shrinking and documented a `count=` workaround.
+- [NumPy PR #30305](https://github.com/numpy/numpy/pull/30305#issuecomment-7434963909): Reviewed `NPY_ENABLE_CPU_FEATURES` / `NPY_DISABLE_CPU_FEATURES` docs against `main`, catching exception/warning mismatches and allow-list edge cases.
+- [DuckDB #29797](https://github.com/duckdb/duckdb/issues/29797#issuecomment-7458058117): Reproduced dropped `LIMIT` over `LEFT JOIN` with empty right side on `2.0.1` and isolated it to `statistics_propagation`.
+- [WinGet #6372](https://github.com/microsoft/winget-cli/issues/6372#issuecomment-7454300892): Simulated Python Install Manager uninstall entries on `winget 1.29.380` to isolate name/publisher correlation and `ManagedByPyManager` behavior.
 - [CPython #151149](https://github.com/python/cpython/issues/151149#issuecomment-7453783310): Reproduced a two-thread interaction between warnings and logging capture on Windows with context-aware warnings enabled.
 - [CPython #163179](https://github.com/python/cpython/issues/163179#issuecomment-7435743261): Reproduced IDLE's two-step undo when replacing selected text and verified that grouping the edits restores one-step undo.
 
