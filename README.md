@@ -3,7 +3,7 @@
 
 <h1>Mikhil Mistry</h1>
 
-Software and data engineer. Mumbai, India.
+Software and data engineer. Mumbai (Bombay), India.
 
 <p>
   <a href="https://mkhlz.net"><img src="https://img.shields.io/badge/Portfolio-mkhlz.net-F7AB00?style=flat&logo=firefox&logoColor=white" alt="Portfolio" /></a>
