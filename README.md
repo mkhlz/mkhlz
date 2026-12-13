@@ -31,20 +31,20 @@ A software and data engineer based in Mumbai, India, with 8+ years of experience
 
 ---
 
-## Open Source Contributions
+## Featured Projects
 
-<details>
-<summary>7 recent upstream issue investigations and PR reviews (CPython, pandas, NumPy, Matplotlib, DuckDB, WinGet)</summary>
-
-- [Matplotlib PR #32587](https://github.com/matplotlib/matplotlib/pull/32587#pullrequestreview-6209445938): Validated `Slider.set_val` / `RangeSlider.set_val` observer ordering on Windows across `Agg`, `TkAgg` (including `flush_events()`), and `QtAgg`.
-- [pandas #72466](https://github.com/pandas-dev/pandas/issues/72466#issuecomment-7434547224): Isolated parallel `read_csv` slowdown on Windows to NumPy `array_from_text` buffer over-allocation/shrinking and documented a `count=` workaround.
-- [NumPy PR #30305](https://github.com/numpy/numpy/pull/30305#issuecomment-7434963909): Reviewed `NPY_ENABLE_CPU_FEATURES` / `NPY_DISABLE_CPU_FEATURES` docs against `main`, catching exception/warning mismatches and allow-list edge cases.
-- [DuckDB #29797](https://github.com/duckdb/duckdb/issues/29797#issuecomment-7458058117): Reproduced dropped `LIMIT` over `LEFT JOIN` with empty right side on `2.0.1` and isolated it to `statistics_propagation`.
-- [WinGet #6372](https://github.com/microsoft/winget-cli/issues/6372#issuecomment-7454300892): Simulated Python Install Manager uninstall entries on `winget 1.29.380` to isolate name/publisher correlation and `ManagedByPyManager` behavior.
-- [CPython #151149](https://github.com/python/cpython/issues/151149#issuecomment-7453783310): Reproduced a two-thread interaction between warnings and logging capture on Windows with context-aware warnings enabled.
-- [CPython #163179](https://github.com/python/cpython/issues/163179#issuecomment-7435743261): Reproduced IDLE's two-step undo when replacing selected text and verified that grouping the edits restores one-step undo.
-
-</details>
+| Project | Description | Tech |
+|---|---|---|
+| **[CORE](https://core.mytle.com)** | Child care CRM and operations platform for The Learning Experience. | `Node.js` `React` `jQuery` `pdf-lib` |
+| **[TimeClock](https://timeclock.mytle.com)** | Clock in and out system for checking children in and out of care. | `Node.js` `Keycloak` |
+| **[Lymphatics & Beyond](https://www.lymphaticsandbeyond.com)** | Website for a lymphedema therapy practice in Mumbai. | `Next.js` `React` `TypeScript` `Tailwind CSS` |
+| **[doc-dl](https://github.com/mkhlz/doc-dl)** | Command-line document downloader with browser fallback and verified PDF reconstruction. | `Python` `Playwright` |
+| **[AI Chats Aggregator](https://github.com/mkhlz/ai-chats-aggregator)** | Discovers and archives publicly shared AI chat links from developer communities. | `Python` `SQLite` |
+| **[Codex Profile Manager](https://github.com/mkhlz/codex-multi-profile-windows)** | Runs multiple isolated Codex Desktop accounts side by side on Windows. | `PowerShell` |
+| **[YT Auto Chapters](https://github.com/mkhlz/yt-auto-chapters)** | Browser extension that generates YouTube chapters with Gemini and adds them to the seek bar. | `TypeScript` `React` `Plasmo` |
+| **yt2md** (private) | Turns a YouTube video into a Markdown article through one prompt layer over four LLM providers. | `Python` `LLM APIs` |
+| **Vault Assistant** (private) | Password assistant PWA whose local model sees item names only, never a secret. | `Node.js` `Ollama` `Vaultwarden` |
+| **Chess Den** (private) | Self-hosted chess server with Stockfish 19: play the engine at 8 levels or friends over WiFi, analysis board with game review, puzzles, and a searchable games archive. | `Node.js` `WebSockets` `SQLite` `Stockfish` |
 
 ---
 
@@ -131,6 +131,33 @@ At The Learning Experience, I also mentored junior developers.
 
 ---
 
+## Open Source
+
+I contribute upstream when I can, mostly small fixes, tests, and docs. Recent ones went to NumPy, Radar, ChurchCRM, and go-magnetar.
+
+<details>
+<summary>Details</summary>
+
+Merged:
+
+- NumPy [#33622](https://github.com/numpy/numpy/pull/33622): documented how `multinomial` handles a float `n`
+- Radar [#3238](https://github.com/skyhook-io/radar/pull/3238): fixed links that reset the namespace picker
+- ChurchCRM [#13155](https://github.com/ChurchCRM/CRM/pull/13155), [#13109](https://github.com/ChurchCRM/CRM/pull/13109), [#13168](https://github.com/ChurchCRM/CRM/pull/13168): a faster upgrade test, a giving statement test, and a Windows setup guide
+- go-magnetar [#701](https://github.com/wmentor/go-magnetar/pull/701): fixed a shallow copy of an agent setting
+
+Investigations and reviews:
+
+- [pandas #72466](https://github.com/pandas-dev/pandas/issues/72466#issuecomment-7434547224): Traced a parallel `read_csv` slowdown on Windows to NumPy's `array_from_text` buffer handling, and documented a `count=` workaround.
+- [NumPy PR #30305](https://github.com/numpy/numpy/pull/30305#issuecomment-7434963909): Checked the CPU feature docs against `main` and reported mismatched exceptions, warnings, and allow-list edge cases.
+- [DuckDB #29797](https://github.com/duckdb/duckdb/issues/29797#issuecomment-7458058117): Narrowed a dropped `LIMIT` over a `LEFT JOIN` in 2.0.1 to the `statistics_propagation` optimizer.
+- [Matplotlib PR #32587](https://github.com/matplotlib/matplotlib/pull/32587#pullrequestreview-6209445938): Tested a slider redraw fix on Windows across the `Agg`, `TkAgg`, and `QtAgg` backends.
+- [CPython #151149](https://github.com/python/cpython/issues/151149#issuecomment-7453783310): Reproduced a two-thread interaction between `warnings` and `logging` capture on Windows.
+- [WinGet #6372](https://github.com/microsoft/winget-cli/issues/6372#issuecomment-7454300892): Simulated Python Install Manager entries to see why WinGet mistakes one Python version for another.
+
+</details>
+
+---
+
 ## GitHub Analytics
 
 <div align="center">
@@ -152,22 +179,6 @@ At The Learning Experience, I also mentored junior developers.
 </a>
 
 </div>
-
----
-
-## Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| **[CORE](https://core.mytle.com)** | Child care CRM and operations platform for The Learning Experience. | `Node.js` `React` `jQuery` `pdf-lib` |
-| **[TimeClock](https://timeclock.mytle.com)** | Clock in and out system for checking children in and out of care. | `Node.js` `Keycloak` |
-| **[doc-dl](https://github.com/mkhlz/doc-dl)** | Command-line document downloader with browser fallback and verified PDF reconstruction. | `Python` `Playwright` |
-| **[AI Chats Aggregator](https://github.com/mkhlz/ai-chats-aggregator)** | Discovers and archives publicly shared AI chat links from developer communities. | `Python` `SQLite` |
-| **[Codex Profile Manager](https://github.com/mkhlz/codex-multi-profile-windows)** | Runs multiple isolated Codex Desktop accounts side by side on Windows. | `PowerShell` |
-| **yt2md** (private) | Turns a YouTube video into a Markdown article through one prompt layer over four LLM providers. | `Python` `LLM APIs` |
-| **Vault Assistant** (private) | Password assistant PWA whose local model sees item names only, never a secret. | `Node.js` `Ollama` `Vaultwarden` |
-| **Chess Den** (private) | Self-hosted chess server with Stockfish 19: play the engine at 8 levels or friends over WiFi, analysis board with game review, puzzles, and a searchable games archive. | `Node.js` `WebSockets` `SQLite` `Stockfish` |
-| **[mkhlz.net](https://mkhlz.net)** | Personal website, portfolio, and writing. | `Web` |
 
 ---
 
